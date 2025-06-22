@@ -64,7 +64,7 @@ And **`click OK`**.
  
 ![Photo](./Folders/WindowsProductActivationP2.png)
 
-# ⚠ Important to now!
+# ⚠ Important to know!
 If you have a problem logon because of this copy of windows must be activated with Microsoft but you already activated windows.
 
 
